@@ -1,5 +1,3 @@
-## Welcome to the Lingyi's wiki!
-
 Here are some of my past works that may help you know better about me -
 
 * [Cost Index Sensitivity Analysis of Insurance Policies](https://github.com/lingyixu/Life-Insurance-Recommendation/blob/master/Cost_Index_Sensitivity_Analysis.pdf) (EXCEL)
